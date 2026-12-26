@@ -4,6 +4,12 @@
 A backend project that aggregates OTT content information across multiple streaming platforms.
 
 ## Technology Stack
+
+- Python
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Uvicorn
 ## My Contribution
 
 ### Riddhi Gupta | Backend Developer
