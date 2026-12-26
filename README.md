@@ -4,6 +4,56 @@
 A backend project that aggregates OTT content information across multiple streaming platforms.
 
 ## Technology Stack
+## My Contribution
+
+### Riddhi Gupta | Backend Developer
+
+**Internship:** Axlero  
+**Module:** Movie & TV Show Management — Member 3  
+**Project Type:** Collaborative Backend Development
+
+As part of a seven-member development team, I contributed
+to the design and implementation of the Movie and TV Show
+Management module for the OTT Content Aggregator API.
+
+### Key Responsibilities
+
+- Developed RESTful APIs for managing movies and TV shows.
+- Implemented CRUD (Create, Read, Update, Delete) operations.
+- Designed request and response schemas using Pydantic.
+- Implemented database operations using SQLAlchemy ORM.
+- Integrated the module with PostgreSQL.
+- Implemented input validation and HTTP error handling.
+- Documented API endpoints using FastAPI's OpenAPI features.
+- Collaborated through GitHub branches and pull requests.
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/titles/` | Create a movie or TV show |
+| GET | `/titles/` | Retrieve all titles |
+| GET | `/titles/{title_id}` | Retrieve a specific title |
+| PUT | `/titles/{title_id}` | Update an existing title |
+| DELETE | `/titles/{title_id}` | Delete a title |
+
+### Skills Developed
+
+- RESTful API Design
+- Backend Development
+- Relational Database Management
+- Object-Relational Mapping (ORM)
+- Data Validation and Error Handling
+- Modular Software Architecture
+- Git and GitHub Collaboration
+
+### Technologies Used
+
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy`
+`Pydantic` `Uvicorn` `Git` `GitHub`
+
+---
+
 
 - Python
 - FastAPI
